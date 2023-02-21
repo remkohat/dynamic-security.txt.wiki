@@ -1,4 +1,4 @@
-# dynamic-security.txt
+# Server-wide dynamic security.txt
 
 Server-wide dynamically created security.txt and optionally signed with OpenPGP key using PHP.
 
