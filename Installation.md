@@ -1,12 +1,12 @@
-## _General installation_
-
-### Copy
+### Copy files
 
 - Copy securitytxt folder to /var/www/
 
   <sup>(for any other location you need to alter apache.conf or nginx.conf)</sup>
 
-### Edit desired fields in /var/www/securitytxt/conf/[config.php](securitytxt/conf/config.php)
+### Edit config.php
+
+Edit desired fields in /var/www/securitytxt/conf/[config.php](securitytxt/conf/config.php)
 
 - Leave empty or comment when the field shouldn't be displayed
 
