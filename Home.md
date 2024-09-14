@@ -6,7 +6,7 @@ https://domain.tld/.well-known/security.txt
 
 For Apache and Nginx.
 
-<sup>(Based on Ubuntu 22.04 server, but should work on older versions and other distro's too)</sup>
+<sup>(Based on Ubuntu 24.04 server, but should work on older versions and other distro's too)</sup>
 
 
 
